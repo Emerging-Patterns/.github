@@ -70,7 +70,7 @@
     {
       "id": "thalia",
       "title": "thalia",
-      "subtitle": "typed json apis over http for bend 2",
+      "subtitle": "web framework for json apis in bend 2",
       "emblem": {
         "paths": [
           "M 0,0 L 2,0",
