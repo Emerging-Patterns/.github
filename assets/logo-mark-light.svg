@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="112 112 288 288" width="288" height="288" role="img" aria-label="Emerging Patterns mark (light surface)">
+  <g fill="none" stroke="#141414" stroke-width="14" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 154 256 A 102 102 0 0 1 256 154 L 358 154 L 358 256 A 102 102 0 0 1 256 358 L 154 358 Z"/>
+    <path d="M 154 256 A 102 102 0 0 0 256 154 A 102 102 0 0 0 358 256 A 102 102 0 0 0 256 358 A 102 102 0 0 0 154 256 Z"/>
+  </g>
+  <circle cx="256" cy="154" r="27" fill="#141414"/>
+  <circle cx="154" cy="256" r="27" fill="#141414"/>
+  <circle cx="358" cy="256" r="27" fill="#141414"/>
+  <circle cx="256" cy="358" r="27" fill="#141414"/>
+  <circle cx="358" cy="154" r="27" fill="#E84C22"/>
+  <circle cx="154" cy="358" r="27" fill="#10B981"/>
+</svg>

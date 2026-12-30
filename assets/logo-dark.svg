@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="Emerging Patterns logo (dark)">
+  <rect width="512" height="512" fill="#0E1117"/>
+  <g fill="none" stroke="#F4F3EE" stroke-width="14" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 154 256 A 102 102 0 0 1 256 154 L 358 154 L 358 256 A 102 102 0 0 1 256 358 L 154 358 Z"/>
+    <path d="M 154 256 A 102 102 0 0 0 256 154 A 102 102 0 0 0 358 256 A 102 102 0 0 0 256 358 A 102 102 0 0 0 154 256 Z"/>
+  </g>
+  <circle cx="256" cy="154" r="27" fill="#F4F3EE"/>
+  <circle cx="154" cy="256" r="27" fill="#F4F3EE"/>
+  <circle cx="358" cy="256" r="27" fill="#F4F3EE"/>
+  <circle cx="256" cy="358" r="27" fill="#F4F3EE"/>
+  <circle cx="358" cy="154" r="27" fill="#EF5330"/>
+  <circle cx="154" cy="358" r="27" fill="#34D399"/>
+</svg>
