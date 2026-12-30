@@ -1,0 +1,318 @@
+{
+  "palette": {
+    "bg": "#0E1117",
+    "grid": "#1B212C",
+    "gridMajor": "#212836",
+    "ink": "#F4F3EE",
+    "eyebrow": "#7B879B",
+    "subtitle": "#8D99AE",
+    "coral": "#EF5330",
+    "mint": "#34D399",
+    "accent": "#475569"
+  },
+  "org": {
+    "id": "org",
+    "title": "Emerging Patterns",
+    "subtitle": "greater than the sum of its parts",
+    "emblem": {
+      "paths": [
+        "M 0,1 A 1,1 0 0 1 1,0 L 2,0 L 2,1 A 1,1 0 0 1 1,2 L 0,2 Z",
+        "M 0,1 A 1,1 0 0 0 1,0 A 1,1 0 0 0 2,1 A 1,1 0 0 0 1,2 A 1,1 0 0 0 0,1 Z"
+      ],
+      "nodes": [
+        { "x": 1, "y": 0, "c": "ink" },
+        { "x": 0, "y": 1, "c": "ink" },
+        { "x": 2, "y": 1, "c": "ink" },
+        { "x": 1, "y": 2, "c": "ink" },
+        { "x": 2, "y": 0, "c": "coral" },
+        { "x": 0, "y": 2, "c": "mint" }
+      ]
+    }
+  },
+  "projects": [
+    {
+      "id": "ez",
+      "title": "ez",
+      "subtitle": "project manager for bend 2",
+      "emblem": {
+        "paths": [
+          "M 0,1 A 1,1 0 0 1 1,0 L 2,0 L 2,1 A 1,1 0 0 1 1,2 L 0,2 Z",
+          "M 1,0 L 1,2",
+          "M 0,1 L 2,1"
+        ],
+        "nodes": [
+          { "x": 1, "y": 0, "c": "ink" },
+          { "x": 0, "y": 1, "c": "ink" },
+          { "x": 1, "y": 1, "c": "ink" },
+          { "x": 2, "y": 1, "c": "ink" },
+          { "x": 1, "y": 2, "c": "ink" },
+          { "x": 2, "y": 0, "c": "coral" },
+          { "x": 0, "y": 2, "c": "mint" }
+        ]
+      }
+    },
+    {
+      "id": "bolt",
+      "title": "bolt",
+      "subtitle": "linter, formatter & lsp for bend 2",
+      "emblem": {
+        "paths": [
+          "M 2,0 L 0,1 L 2,1 L 0,2"
+        ],
+        "nodes": [
+          { "x": 2, "y": 0, "c": "coral" },
+          { "x": 0, "y": 1, "c": "ink" },
+          { "x": 2, "y": 1, "c": "ink" },
+          { "x": 0, "y": 2, "c": "mint" }
+        ]
+      }
+    },
+    {
+      "id": "thalia",
+      "title": "thalia",
+      "subtitle": "typed json apis over http for bend 2",
+      "emblem": {
+        "paths": [
+          "M 0,0 L 2,0",
+          "M 1,0 L 1,2",
+          "M 0,0 A 1,1 0 0 0 1,1 A 1,1 0 0 0 2,0"
+        ],
+        "nodes": [
+          { "x": 0, "y": 0, "c": "coral" },
+          { "x": 1, "y": 0, "c": "ink" },
+          { "x": 2, "y": 0, "c": "mint" },
+          { "x": 1, "y": 1, "c": "ink" },
+          { "x": 1, "y": 2, "c": "ink" }
+        ]
+      }
+    },
+    {
+      "id": "snap",
+      "title": "snap",
+      "subtitle": "program runner for bend 2",
+      "emblem": {
+        "paths": [
+          "M 0,0 L 0,2",
+          "M 0,0 L 2,1 L 0,2",
+          "M 0,1 L 2,1"
+        ],
+        "nodes": [
+          { "x": 0, "y": 0, "c": "ink" },
+          { "x": 0, "y": 1, "c": "mint" },
+          { "x": 0, "y": 2, "c": "ink" },
+          { "x": 2, "y": 1, "c": "coral" }
+        ]
+      }
+    },
+    {
+      "id": "shake",
+      "title": "shake",
+      "subtitle": "cli argument parser for bend 2",
+      "emblem": {
+        "paths": [
+          "M 0,1 L 2,1",
+          "M 1,1 A 1,1 0 0 1 2,0",
+          "M 1,1 A 1,1 0 0 0 2,2"
+        ],
+        "nodes": [
+          { "x": 0, "y": 1, "c": "coral" },
+          { "x": 1, "y": 1, "c": "ink" },
+          { "x": 2, "y": 0, "c": "ink" },
+          { "x": 2, "y": 1, "c": "ink" },
+          { "x": 2, "y": 2, "c": "mint" }
+        ]
+      }
+    },
+    {
+      "id": "episteme",
+      "title": "episteme",
+      "subtitle": "summary-less rag without embeddings",
+      "emblem": {
+        "paths": [
+          "M 0,0 L 1,0 A 1,1 0 0 1 2,1",
+          "M 0,1 L 2,1",
+          "M 0,2 L 1,2 A 1,1 0 0 0 2,1"
+        ],
+        "nodes": [
+          { "x": 0, "y": 0, "c": "ink" },
+          { "x": 0, "y": 1, "c": "ink" },
+          { "x": 0, "y": 2, "c": "ink" },
+          { "x": 1, "y": 1, "c": "mint" },
+          { "x": 2, "y": 1, "c": "coral" }
+        ]
+      }
+    },
+    {
+      "id": "ezhttp",
+      "title": "ezhttp",
+      "subtitle": "http/1.1 client and server for bend 2",
+      "emblem": {
+        "paths": [
+          "M 0,0 L 1,0 A 1,1 0 0 1 2,1",
+          "M 2,2 L 1,2 A 1,1 0 0 1 0,1",
+          "M 0,1 L 2,1"
+        ],
+        "nodes": [
+          { "x": 0, "y": 0, "c": "coral" },
+          { "x": 1, "y": 0, "c": "ink" },
+          { "x": 0, "y": 1, "c": "ink" },
+          { "x": 2, "y": 1, "c": "ink" },
+          { "x": 1, "y": 2, "c": "ink" },
+          { "x": 2, "y": 2, "c": "mint" }
+        ]
+      }
+    },
+    {
+      "id": "ezjson",
+      "title": "ezjson",
+      "subtitle": "rfc 8259 json for bend 2",
+      "emblem": {
+        "paths": [
+          "M 0.85,0 A 0.85,1 0 0 0 0,1 A 0.85,1 0 0 0 0.85,2",
+          "M 1.15,0 A 0.85,1 0 0 1 2,1 A 0.85,1 0 0 1 1.15,2",
+          "M 1,0.55 L 1,1.45"
+        ],
+        "nodes": [
+          { "x": 0, "y": 1, "c": "coral" },
+          { "x": 2, "y": 1, "c": "mint" },
+          { "x": 1, "y": 0.55, "c": "ink" },
+          { "x": 1, "y": 1.45, "c": "ink" }
+        ]
+      }
+    },
+    {
+      "id": "ezmcp",
+      "title": "ezmcp",
+      "subtitle": "model context protocol for bend 2",
+      "emblem": {
+        "paths": [
+          "M 0,0 L 0,2",
+          "M 2,0 L 2,2",
+          "M 0,1 L 2,1",
+          "M 0,0 A 1,1 0 0 0 1,1 A 1,1 0 0 0 2,0",
+          "M 0,2 A 1,1 0 0 1 1,1 A 1,1 0 0 1 2,2"
+        ],
+        "nodes": [
+          { "x": 0, "y": 0, "c": "ink" },
+          { "x": 2, "y": 0, "c": "ink" },
+          { "x": 1, "y": 1, "c": "coral" },
+          { "x": 0, "y": 2, "c": "ink" },
+          { "x": 2, "y": 2, "c": "mint" }
+        ]
+      }
+    },
+    {
+      "id": "ezsys",
+      "title": "ezsys",
+      "subtitle": "system helpers for bend 2",
+      "emblem": {
+        "paths": [
+          "M 0,0 L 2,0 L 2,2 L 0,2 Z",
+          "M 1,0 L 1,1 L 2,1"
+        ],
+        "nodes": [
+          { "x": 0, "y": 0, "c": "ink" },
+          { "x": 2, "y": 0, "c": "ink" },
+          { "x": 1, "y": 1, "c": "coral" },
+          { "x": 0, "y": 2, "c": "ink" },
+          { "x": 2, "y": 2, "c": "mint" }
+        ]
+      }
+    },
+    {
+      "id": "eztoml",
+      "title": "eztoml",
+      "subtitle": "toml v1.0.0 for bend 2",
+      "emblem": {
+        "paths": [
+          "M 0,0 L 0,2",
+          "M 0,0 L 2,0",
+          "M 0,1 L 2,1",
+          "M 0,2 L 1,2"
+        ],
+        "nodes": [
+          { "x": 0, "y": 0, "c": "coral" },
+          { "x": 2, "y": 0, "c": "ink" },
+          { "x": 0, "y": 1, "c": "ink" },
+          { "x": 2, "y": 1, "c": "mint" },
+          { "x": 0, "y": 2, "c": "ink" },
+          { "x": 1, "y": 2, "c": "ink" }
+        ]
+      }
+    },
+    {
+      "id": "ezimg",
+      "title": "ezimg",
+      "subtitle": "png & jpeg images for bend 2",
+      "emblem": {
+        "paths": [
+          "M 0,2 L 0,0 L 2,0",
+          "M 0,2 A 1,1 0 0 1 1,1 A 1,1 0 0 0 2,2 L 0,2"
+        ],
+        "nodes": [
+          { "x": 0, "y": 0, "c": "ink" },
+          { "x": 2, "y": 0, "c": "coral" },
+          { "x": 1, "y": 1, "c": "mint" },
+          { "x": 0, "y": 2, "c": "ink" },
+          { "x": 2, "y": 2, "c": "ink" }
+        ]
+      }
+    },
+    {
+      "id": "ezaudio",
+      "title": "ezaudio",
+      "subtitle": "wav & mp3 audio for bend 2",
+      "emblem": {
+        "paths": [
+          "M 0,1 A 1,1 0 0 1 1,0 L 1,2 A 1,1 0 0 1 2,1",
+          "M 0,1 L 0,2",
+          "M 2,0 L 2,1"
+        ],
+        "nodes": [
+          { "x": 0, "y": 1, "c": "mint" },
+          { "x": 0, "y": 2, "c": "ink" },
+          { "x": 1, "y": 0, "c": "coral" },
+          { "x": 1, "y": 2, "c": "ink" },
+          { "x": 2, "y": 0, "c": "ink" },
+          { "x": 2, "y": 1, "c": "ink" }
+        ]
+      }
+    },
+    {
+      "id": "actions",
+      "title": "actions",
+      "subtitle": "reusable github actions for bend 2",
+      "emblem": {
+        "paths": [
+          "M 0,1 A 1,1 0 0 1 1,0 A 1,1 0 0 1 2,1 A 1,1 0 0 1 1,2 A 1,1 0 0 1 0,1 Z",
+          "M 1,0 L 1,2"
+        ],
+        "nodes": [
+          { "x": 0, "y": 1, "c": "coral" },
+          { "x": 1, "y": 0, "c": "ink" },
+          { "x": 1, "y": 2, "c": "ink" },
+          { "x": 2, "y": 1, "c": "mint" }
+        ]
+      }
+    },
+    {
+      "id": "skills",
+      "title": "skills",
+      "subtitle": "shared claude code skills for bend 2",
+      "emblem": {
+        "paths": [
+          "M 1,0 L 1,2",
+          "M 0,1 L 2,1",
+          "M 0,1 A 1,1 0 0 0 1,0 A 1,1 0 0 0 2,1 A 1,1 0 0 0 1,2 A 1,1 0 0 0 0,1 Z"
+        ],
+        "nodes": [
+          { "x": 1, "y": 1, "c": "coral" },
+          { "x": 1, "y": 0, "c": "ink" },
+          { "x": 0, "y": 1, "c": "ink" },
+          { "x": 2, "y": 1, "c": "mint" },
+          { "x": 1, "y": 2, "c": "ink" }
+        ]
+      }
+    }
+  ]
+}

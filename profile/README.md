@@ -1,8 +1,4 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Emerging-Patterns/.github/main/assets/org-banner-dark.png">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Emerging-Patterns/.github/main/assets/org-banner-light.png">
-  <img alt="Emerging Patterns — greater than the sum of its parts" src="https://raw.githubusercontent.com/Emerging-Patterns/.github/main/assets/org-banner-dark.png" width="100%">
-</picture>
+![Emerging Patterns — greater than the sum of its parts](https://raw.githubusercontent.com/Emerging-Patterns/.github/main/assets/org-banner-dark.png)
 
 Open-source tools and libraries built from small, composable, verified building blocks.
 

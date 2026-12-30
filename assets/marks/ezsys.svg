@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="112 112 288 288" width="288" height="288" role="img" aria-label="ezsys mark">
+  <g>
+    <g fill="none" stroke="#F4F3EE" stroke-width="14" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 154.0,154.0 L 358.0,154.0 L 358.0,358.0 L 154.0,358.0 Z"/>
+    <path d="M 256.0,154.0 L 256.0,256.0 L 358.0,256.0"/>
+    </g>
+    <circle cx="154.0" cy="154.0" r="27" fill="#F4F3EE"/>
+    <circle cx="358.0" cy="154.0" r="27" fill="#F4F3EE"/>
+    <circle cx="256.0" cy="256.0" r="27" fill="#EF5330"/>
+    <circle cx="154.0" cy="358.0" r="27" fill="#F4F3EE"/>
+    <circle cx="358.0" cy="358.0" r="27" fill="#34D399"/>
+  </g>
+</svg>
